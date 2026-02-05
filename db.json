@@ -4,7 +4,8 @@
     {
       "id": "1",
       "title": "a title",
-      "views": 100
+      "views": 100,
+      "isDeleted": true
     },
     {
       "id": "2",
@@ -24,7 +25,14 @@
     {
       "title": "ehehehehe",
       "views": "100",
-      "id": "5"
+      "id": "5",
+      "isDeleted": true
+    },
+    {
+      "id": "6",
+      "title": "ff",
+      "views": "333",
+      "isDeleted": true
     }
   ],
   "comments": [
